@@ -80,39 +80,42 @@ Languages and technologies used across our projects:
 Live numbers for all public, non-fork repositories in the organization. Refreshed daily by GitHub Actions.
 
 <!-- STATS:START -->
-_Last updated 2026-12-18 09:09 UTC · generated automatically by GitHub Actions_
+_Last updated 2026-12-19 08:53 UTC · generated automatically by GitHub Actions_
 
 | Repositories | Stars | Forks | Contributors | Languages |
 |:---:|:---:|:---:|:---:|:---:|
-| 8 | 7 | 10 | 2 | 14 |
+| 9 | 7 | 10 | 2 | 16 |
 
 ### Top repositories
 
 | # | Repository | Description | Stars | Forks | Language | Last push |
 |:---:|:---|:---|:---:|:---:|:---:|:---:|
 | 1 | [`fetch`](https://github.com/xof-next/fetch) | — | 2 | 1 | JavaScript | 2026-08-19 |
-| 2 | [`.github`](https://github.com/xof-next/.github) | — | 1 | 0 | Python | 2026-12-17 |
+| 2 | [`.github`](https://github.com/xof-next/.github) | — | 1 | 0 | Python | 2026-12-18 |
 | 3 | [`astra`](https://github.com/xof-next/astra) | Astra is a general-purpose programming language focused on simplicity, modularity, and performance, designed to provide a consistent and extensible development experience. | 1 | 4 | C++ | 2026-11-15 |
 | 4 | [`https-proxy-agent`](https://github.com/xof-next/https-proxy-agent) | — | 1 | 1 | JavaScript | 2026-08-19 |
 | 5 | [`sc-archive`](https://github.com/xof-next/sc-archive) | Open-source CLI for password-protected .sc archives. The whole ZIP payload is encrypted with AES-256-GCM and scrypt-derived keys, file names stay hidden, and a separate recovery token can unlock the archive if the password is lost. Ruby and Rust implementations. | 1 | 1 | Ruby | 2026-11-04 |
 | 6 | [`XQuic`](https://github.com/xof-next/XQuic) | XQuic (@xof/quic) is a low-level QUIC v1/v2 & HTTP/3 stack for Node.js 20+. Built as a foundational block for real-time and multi-region systems, it features connection management, TLS 1.3 (Cert/PSK), multiplexed streams, flow control, loss recovery, QPACK, and HTTP Datagrams. It operates as a protocol layer, not a drop-in client replacement. | 1 | 3 | JavaScript | 2026-11-07 |
 | 7 | [`baileys-voip`](https://github.com/xof-next/baileys-voip) | Xof Next - Enhanced Baileys VoIP Fork | 0 | 0 | JavaScript | 2026-12-17 |
 | 8 | [`skelton`](https://github.com/xof-next/skelton) | — | 0 | 0 | JavaScript | 2026-12-17 |
+| 9 | [`skelton2`](https://github.com/xof-next/skelton2) | — | 0 | 0 | TypeScript | 2026-12-19 |
 
 ### Top languages
 
 ```text
-JavaScript     █████████████████░░░░░░░  68.9%
-Dart           █████░░░░░░░░░░░░░░░░░░░  19.9%
-C++            ██░░░░░░░░░░░░░░░░░░░░░░   8.0%
-Python         █░░░░░░░░░░░░░░░░░░░░░░░   1.0%
-Ruby           █░░░░░░░░░░░░░░░░░░░░░░░   0.7%
-Rust           █░░░░░░░░░░░░░░░░░░░░░░░   0.7%
-CMake          █░░░░░░░░░░░░░░░░░░░░░░░   0.2%
-C              █░░░░░░░░░░░░░░░░░░░░░░░   0.1%
+JavaScript     ███████████░░░░░░░░░░░░░  45.1%
+TypeScript     ████████░░░░░░░░░░░░░░░░  32.9%
+Dart           ███░░░░░░░░░░░░░░░░░░░░░  12.4%
+C++            █░░░░░░░░░░░░░░░░░░░░░░░   5.0%
+Rust           █░░░░░░░░░░░░░░░░░░░░░░░   2.9%
+Python         █░░░░░░░░░░░░░░░░░░░░░░░   0.6%
+Ruby           █░░░░░░░░░░░░░░░░░░░░░░░   0.5%
+HTML           █░░░░░░░░░░░░░░░░░░░░░░░   0.2%
+CMake          █░░░░░░░░░░░░░░░░░░░░░░░   0.1%
 Shell          █░░░░░░░░░░░░░░░░░░░░░░░   0.1%
+C              █░░░░░░░░░░░░░░░░░░░░░░░   0.1%
 C#             █░░░░░░░░░░░░░░░░░░░░░░░   0.1%
-Kotlin         █░░░░░░░░░░░░░░░░░░░░░░░   0.1%
+Kotlin         █░░░░░░░░░░░░░░░░░░░░░░░   0.0%
 PowerShell     █░░░░░░░░░░░░░░░░░░░░░░░   0.0%
 Makefile       █░░░░░░░░░░░░░░░░░░░░░░░   0.0%
 Dockerfile     █░░░░░░░░░░░░░░░░░░░░░░░   0.0%
@@ -120,18 +123,19 @@ Dockerfile     █░░░░░░░░░░░░░░░░░░░░�
 
 ### Top contributors
 
-<p align="center"><a href="https://github.com/Xyraakyzzz" title="Xyraakyzzz: 164 contributions"><img src="https://github.com/Xyraakyzzz.png?size=96" width="56" height="56" alt="Xyraakyzzz"></a><a href="https://github.com/XyraaRynn" title="XyraaRynn: 143 contributions"><img src="https://github.com/XyraaRynn.png?size=96" width="56" height="56" alt="XyraaRynn"></a></p>
+<p align="center"><a href="https://github.com/Xyraakyzzz" title="Xyraakyzzz: 165 contributions"><img src="https://github.com/Xyraakyzzz.png?size=96" width="56" height="56" alt="Xyraakyzzz"></a><a href="https://github.com/XyraaRynn" title="XyraaRynn: 148 contributions"><img src="https://github.com/XyraaRynn.png?size=96" width="56" height="56" alt="XyraaRynn"></a></p>
 
 | # | Contributor | Contributions |
 |:---:|:---|:---:|
-| 1 | [@Xyraakyzzz](https://github.com/Xyraakyzzz) | 164 |
-| 2 | [@XyraaRynn](https://github.com/XyraaRynn) | 143 |
+| 1 | [@Xyraakyzzz](https://github.com/Xyraakyzzz) | 165 |
+| 2 | [@XyraaRynn](https://github.com/XyraaRynn) | 148 |
 
 ### Recently updated
 
+- [`skelton2`](https://github.com/xof-next/skelton2) · last push 2026-12-19
+- [`.github`](https://github.com/xof-next/.github) · last push 2026-12-18
 - [`skelton`](https://github.com/xof-next/skelton) · last push 2026-12-17
 - [`baileys-voip`](https://github.com/xof-next/baileys-voip) · last push 2026-12-17
-- [`.github`](https://github.com/xof-next/.github) · last push 2026-12-17
 - [`astra`](https://github.com/xof-next/astra) · last push 2026-11-15
 - [`XQuic`](https://github.com/xof-next/XQuic) · last push 2026-11-07
 - [`sc-archive`](https://github.com/xof-next/sc-archive) · last push 2026-11-04
